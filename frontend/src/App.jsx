@@ -25,11 +25,11 @@ export default function App() {
       setTasks(Array.isArray(parsed.tasks) ? parsed.tasks : []);
     } catch (err) {
       setError(err.message || 'Error inesperado');
-    } finally { setLoading(false); }
-  }
+    } finally { setLoading(fals); }
+  
 
   return <div className="page">
-    <header className="topbar"><div className="brandmark">CB</div><div><strong>CODING BOOTCAMP</strong><span>ESPOL · AI Integration Lab</span></div><span className="tag">Desp continuo S3</span></header>
+    <header className="topbar"><div className="brandmark">CB</div><div><strong>CODING BOOTCAMP</strong><span>ESPOL · AI Integration Lab</span></div><span className="tag">Taller 8 - versión 2.0</span></header>
     <main className="container">
       <div className="eyebrow">INTEGRACIÓN DE INTELIGENCIA ARTIFICIAL</div>
       <h1>De una idea a un plan con Gemini</h1>
