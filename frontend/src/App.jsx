@@ -25,8 +25,8 @@ export default function App() {
       setTasks(Array.isArray(parsed.tasks) ? parsed.tasks : []);
     } catch (err) {
       setError(err.message || 'Error inesperado');
-    } finally { setLoading(fals); }
-  
+    } finally { setLoading(false); }
+  }
 
   return <div className="page">
     <header className="topbar"><div className="brandmark">CB</div><div><strong>CODING BOOTCAMP</strong><span>ESPOL · AI Integration Lab</span></div><span className="tag">Taller 8 - versión 2.0</span></header>
